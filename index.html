@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>শুভ জন্মদিন 🎂</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Dancing+Script:wght@700&family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="intro">
+  <div class="dolls" id="dolls"><span class="lheart">💞</span>
+  <svg id="boy" viewBox="0 0 100 150" aria-hidden="true">
+    <rect x="30" y="88" width="40" height="34" rx="10" fill="#4f8ef7"/>
+    <rect x="16" y="90" width="14" height="28" rx="7" fill="#4f8ef7"/>
+    <rect x="70" y="90" width="14" height="28" rx="7" fill="#4f8ef7"/>
+    <circle cx="23" cy="121" r="6" fill="#ffd2a8"/><circle cx="77" cy="121" r="6" fill="#ffd2a8"/>
+    <rect x="34" y="120" width="13" height="24" rx="6" fill="#3b3b5c"/>
+    <rect x="53" y="120" width="13" height="24" rx="6" fill="#3b3b5c"/>
+    <circle cx="50" cy="46" r="30" fill="#ffd2a8"/>
+    <circle cx="21" cy="48" r="6" fill="#ffd2a8"/><circle cx="79" cy="48" r="6" fill="#ffd2a8"/>
+    <path d="M20 40 Q22 10 50 12 Q78 10 80 40 Q68 24 50 28 Q32 24 20 40Z" fill="#4a2c1a"/>
+    <circle cx="39" cy="46" r="4" fill="#222"/><circle cx="61" cy="46" r="4" fill="#222"/>
+    <circle cx="40.5" cy="44.5" r="1.3" fill="#fff"/><circle cx="62.5" cy="44.5" r="1.3" fill="#fff"/>
+    <circle cx="33" cy="58" r="5" fill="#ff9bb3" opacity=".6"/><circle cx="67" cy="58" r="5" fill="#ff9bb3" opacity=".6"/>
+    <path id="mouth" d="M42 66 Q50 59 58 66" stroke="#a33" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path id="tear" d="M36 52 Q33 58 36 60 Q39 58 36 52Z" fill="#7ec8ff"/>
+  </svg>
+  <svg id="girl" viewBox="0 0 100 150" aria-hidden="true">
+    <path d="M16 50 Q16 8 50 8 Q84 8 84 50 L90 104 Q50 114 10 104Z" fill="#2b1a12"/>
+    <rect x="38" y="128" width="9" height="16" rx="4" fill="#ffd2a8"/><rect x="53" y="128" width="9" height="16" rx="4" fill="#ffd2a8"/>
+    <path d="M30 86 L70 86 L86 134 L14 134Z" fill="#ff6b93"/>
+    <rect x="16" y="90" width="14" height="28" rx="7" fill="#ff6b93"/><rect x="70" y="90" width="14" height="28" rx="7" fill="#ff6b93"/>
+    <circle cx="23" cy="121" r="6" fill="#ffd2a8"/><circle cx="77" cy="121" r="6" fill="#ffd2a8"/>
+    <circle cx="50" cy="46" r="30" fill="#ffd2a8"/>
+    <path d="M20 42 Q24 14 50 14 Q76 14 80 42 Q64 26 50 30 Q36 26 20 42Z" fill="#2b1a12"/>
+    <circle cx="39" cy="46" r="4" fill="#222"/><circle cx="61" cy="46" r="4" fill="#222"/>
+    <circle cx="40.5" cy="44.5" r="1.3" fill="#fff"/><circle cx="62.5" cy="44.5" r="1.3" fill="#fff"/>
+    <path d="M34 41 L31 38M43 40 L45 37M57 40 L55 37M66 41 L69 38" stroke="#222" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="33" cy="58" r="5" fill="#ff9bb3" opacity=".6"/><circle cx="67" cy="58" r="5" fill="#ff9bb3" opacity=".6"/>
+    <path d="M42 63 Q50 72 58 63" stroke="#a33" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M70 16 L82 9 L82 23Z M70 16 L58 9 L58 23Z" fill="#ff3d71"/><circle cx="70" cy="16" r="3.5" fill="#ffd34d"/>
+  </svg>
+  </div>
+  <h1>Do you Love me ?</h1>
+  <div id="introMsg"></div>
+  <label class="pick">🎵 নিজের পছন্দের বাংলা গান বাছাই করো (ঐচ্ছিক)<input type="file" id="songFile" accept="audio/*" hidden></label>
+  <div id="pickName" class="pick" style="cursor:default;text-decoration:none"></div>
+  <div class="choices">
+    <button class="btn" id="yes">Yes</button>
+    <button class="btn" id="no">No</button>
+  </div>
+</div>
+<canvas id="confetti"></canvas>
+<div id="hearts"></div>
+<label class="music on pickfab" id="pickFab" title="গান বাছাই করো">🎵<input type="file" id="songFile2" accept="audio/*" hidden></label>
+<button class="music on" id="music" aria-label="music">🔊</button>
+<button class="theme" id="theme" aria-label="theme">🌙</button>
+
+<header class="hero">
+  <div class="script">Happy Birthday</div>
+  <h1 id="title"></h1>
+  <p id="typed"></p>
+  <div class="stage" id="stage"><div class="herocake" id="herocake"></div><div class="bouquet" id="bouquet"></div></div>
+  <button class="btn" id="party">🎉 সারপ্রাইজ!</button>
+</header>
+
+<main>
+<section>
+  <h2>🎂 ফুঁ দাও, ইচ্ছে করো!</h2>
+  <p class="sub">মোমবাতিতে ক্লিক করো বা নিচের বাটনে চাপ দাও</p>
+  <div class="cake" id="cake">
+    <div class="candles"><div class="candle"><i class="flame"></i></div><div class="candle"><i class="flame"></i></div><div class="candle"><i class="flame"></i></div></div>
+    <div class="layer l3"></div><div class="drip"></div><div class="layer l2"></div><div class="layer l1"></div>
+  </div>
+  <button class="btn" id="blow">🕯️ ফুঁ দাও</button>
+</section>
+
+<section>
+  <h2>💖 তোমাকে ভালোবাসার কারণ</h2>
+  <p class="sub">কার্ডে ক্লিক করে দেখো</p>
+  <div class="grid" id="reasons"></div>
+</section>
+
+<section>
+  <h2>💌 তোমার জন্য একটি চিঠি</h2>
+  <p class="sub">খামটিতে ক্লিক করো</p>
+  <div class="env" id="env"><div class="envtop">💌</div><div class="letter"><div id="letterText"></div><div class="sign script" id="sign"></div></div></div>
+</section>
+
+<section id="heartWin">
+  <div class="hw-box">
+    <canvas class="hw-canvas" id="hwCanvas"></canvas>
+    <div class="hw-ask" id="hwAsk"><div class="hw-askbox"><p class="hw-asktext" id="hwAskText"></p><button class="hw-askbtn" id="hwAskBtn" type="button">❤️ দেখো</button></div></div>
+    <div class="hw-stage" id="hwStage"></div>
+    <div class="hw-msg"><h1 id="hwL1"></h1><p id="hwL2"></p></div>
+    <button class="hw-replay" id="hwReplay" type="button">আবার দেখো</button>
+  </div>
+</section>
+<section>
+  <h2>📸 আমাদের সুন্দর মুহূর্ত</h2>
+  <p class="sub" id="memHint"></p>
+  <div class="memstage" id="gallery">
+    <div class="memshow" id="memShow"></div>
+    <div class="membox" id="memBox" role="button" tabindex="0" aria-label="স্মৃতির বাক্স">
+      <div class="mb-glow"></div>
+      <div class="mb-lid"><i class="mb-bow">🎀</i></div>
+      <div class="mb-body"><span class="mb-heart">❤️</span></div>
+    </div>
+    <div class="memcount" id="memCount"></div>
+  </div>
+  <label class="btn" style="cursor:pointer">➕ ছবি যোগ করো<input type="file" id="file" accept="image/*" multiple hidden></label>
+</section>
+<section id="iluWin">
+  <div class="ilu-box"><canvas id="iluCanvas"></canvas></div>
+</section>
+<section data-final="1" id="endWin">
+  <div class="endmsg"><p class="endtext"><span class="ghost" id="endGhost"></span><span class="live" id="endLive"></span></p></div>
+  <div class="thanks wait" id="endThanks">
+    <h2>এত সময় এইসব পাগলামি দেখার জন্য ধন্যবাদ ।</h2>
+    <p class="big script">Enjoy your Day ❤️☺️</p>
+    <div class="endbox"><button class="btn" id="endBtn">Happy Endings</button></div>
+  </div>
+</section>
+</main>
+<footer><span class="script" style="font-size:1.6rem;color:var(--accent)">Forever &amp; Always ❤️</span><br>তোমার জন্য ভালোবাসায় তৈরি</footer>
+
+<div id="soundGate" role="dialog" aria-modal="true" aria-label="sound">
+  <div class="sg-box">
+    <div class="sg-ico">🔊</div>
+    <p class="sg-text">please press ok</p>
+    <button id="soundOk" type="button" class="btn">OK</button>
+  </div>
+</div>
+<script src="script.js"></script>
+<script>
+// OK চাপলে সাউন্ড চালু হয় (ব্রাউজারের নিয়মে গান চালাতে একটা ক্লিক লাগে, সেটা এই OK-ই)
+document.getElementById('soundOk').addEventListener('click',function(){
+  if(window.fxWarm)window.fxWarm();   // আতশবাজির শব্দের কাঁচামাল আগে থেকেই তৈরি
+  if(window.__startSong)window.__startSong();
+  var g=document.getElementById('soundGate');
+  g.classList.add('off');
+  setTimeout(function(){g.remove()},600);
+});
+</script>
+</body>
+</html>
